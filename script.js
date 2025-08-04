@@ -1,5 +1,5 @@
 const display = document.getElementById("display");
-const buttons = document.querySelectorAll(".button-container button");
+const buttons = document.querySelectorAll(".button button");
 
 buttons.forEach(button => {
   button.addEventListener("click", () => {
