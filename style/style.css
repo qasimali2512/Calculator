@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color:  #87e0ff;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;  
+    
+}
+.main-container{
+    text-align: center;
+    display: flex;
+   
+    background-color: black;
+   flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 330px;
+    padding: 1.5rem;
+    border-radius: 1.2rem;
+
+}
+.text-cont {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    text-align: left;
+    gap: 0.7rem;
+}
+.display{
+   
+  font-size: 1.5rem;
+  width: 100%;
+  text-align: right;
+  border-radius: 8px;
+  border: none;
+  padding: 1rem;
+  background-color: #f2f2f2;
+}
+
+
+.button{
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    
+}
+ .button button {
+  height: 3.75rem;
+  width: 3.75rem;
+  
+  border: none;
+  border-radius: 8px;
+ 
+ font-size: 1.5rem;
+  cursor: pointer;
+  transition: background 0.3s;
+} 
+.button button:hover {
+  background-color: #ccc;
+}
+#del{
+    background-color: orangered;
+    color: white;
+    transition: all 0.9s ease;
+}
+#del:hover{
+    background-color: #d44100;
+  transform: scale(1.02);
+}
+#equal {
+  grid-column: span 4;
+  height: 3.75rem;
+  width: 100%;
+  background-color: orangered;
+  color: white;
+  font-size: 2rem;
+  font-weight: 500;
+  transition: all 0.9s ease;
+}
+#equal:hover{
+ 
+  background-color: #d44100;
+  transform: scale(1.02);
+}
+
+ @media (max-width: 425px) {
+  .main-container{
+    width: 350px;
+  }
+  
+   .button button {
+  height: 3.5rem;
+
+  font-size: 1rem;
+}
+
+} 
+
+
